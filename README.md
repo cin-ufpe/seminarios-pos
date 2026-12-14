@@ -40,4 +40,4 @@ O objetivo da disciplina é fornecer uma visão geral das atividades associadas 
 | 13 | 23.11.26 | Estratégias de Publicação Científica                                               | [Leopoldo Teixeira](https://leopoldomt.github.io/)                            |
 | 14 | 30.11.26 | _What a Neuron Can See: Pruning Large Language Models with Gromov’s Observable Diameter_ | [Tom Hanika](https://tomhanika.de)                            |
 | 15 | 07.12.26 | Preparando apresentações acadêmicas                                                | [Leopoldo Teixeira](https://leopoldomt.github.io/)                            |
-| 16 | 14.12.26 | **(a confirmar)** (possível atividade de recuperação)                              | —                                                                             |
+| 16 | 14.12.26 | Atividade de recuperação                              | —                                                                             |
